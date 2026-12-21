@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CloudPay_HCE_SDK",
-            url: "https://repo.extranet.netcetera.biz/nexus/repository/internal-repository-release/com/netcetera/gd/cloudpay/hce.ios.sdk/4.0.0/cloudpay-ios-hce-sdk-4.0.0.zip",
-            checksum: "2079cfb9881ed248b893668410055b01861369eb262021cdb4650ccae0624e98"
+            url: "https://repo.extranet.netcetera.biz/nexus/repository/internal-repository-release/com/netcetera/gd/cloudpay/hce.ios.sdk/4.0.1/cloudpay-ios-hce-sdk-4.0.1.zip",
+            checksum: "1e7ca652753f7b8f59878c62085421388f72f57a86893d6e47567de1ade8b02e"
         )
     ]
 )
